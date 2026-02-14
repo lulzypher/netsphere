@@ -1,0 +1,7 @@
+{
+  "name": "NetSphere",
+  "description": "A decentralized 3D grid world for exploring digital identities and pinned content. Interact with floating spheres representing people, explore their spaces, and manage your W3C DIDs in a heavy, gravity-influenced environment.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
